@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "160080002717",
+    "project_id": "channapatnanammapride-dacdd",
+    "storage_bucket": "channapatnanammapride-dacdd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:160080002717:android:8ae4724fd12a4c19789e74",
+        "android_client_info": {
+          "package_name": "com.chethan.channapatnanammapride"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEuhE75bCiMAesBmxOnCYebOk-LyN-wtI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
